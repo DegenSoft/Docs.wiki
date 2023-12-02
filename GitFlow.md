@@ -103,3 +103,45 @@ jobs:
 ```
 
 Обратите внимание, что вам нужно адаптировать эти файлы под свои потребности и используемые технологии. Вероятно, вам также придется настроить секреты GitHub для хранения конфиденциальной информации, такой как ключи API и токены доступа для релизов.
+
+### Пример GitHub Actions для CI/CD и релизов Electron App (`deploy.yml`):
+
+```name: Build Electron App
+
+on:
+  push:
+    branches:
+      - master # Замените на вашу основную ветку
+env:
+  GH_TOKEN: ${{ secrets.GH_TOKEN }} # GH_TOKEN для создания релизов
+  CSC_IDENTITY_AUTO_DISCOVERY : false # Переменная для отмены лицензирования софта на macOS
+jobs:
+  build:
+    runs-on: macos-latest # win-latest, ubuntu-latest
+
+    steps:
+    - name: Checkout Repository
+      uses: actions/checkout@v2
+
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: '14'
+
+    - name: Install Dependencies
+      run: |
+        npm install
+
+    - name: Build react-scripts
+      run: |
+        CI=false npm run build
+
+    - name: Build Electron App
+      run: |
+        npx electron-builder --mac --win --publish always 
+
+    - name: Upload Artifacts
+      uses: actions/upload-artifact@v2
+      with:
+        name: release
+        path: ./dist # Измените на путь к вашим собранным файлам
