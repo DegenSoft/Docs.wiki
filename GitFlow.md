@@ -119,7 +119,7 @@ env:
   CSC_IDENTITY_AUTO_DISCOVERY : false # Переменная для отмены лицензирования софта на macOS
 jobs:
   build:
-    runs-on: macos-latest # win-latest, ubuntu-latest
+    runs-on: macos-latest # windows-latest, ubuntu-latest
 
     steps:
     - name: Checkout Repository
