@@ -41,6 +41,12 @@ git checkout -b master
 git tag -a v1.0.0 -m "Release 1.0.0"
 ```
 
+### Commits:
+   - Коммиты делаются в ветки test/dev 
+   - Название коммитов должно соответствовать и описывать внесенные изменения
+   - Частота коммитов неограничена
+   - В конце рабочего дня/работы по проекту обязательно коммитить все изменения
+
 ### GitHub Actions:
    - Создайте файл `.github/workflows/main.yml` для настройки вашего workflow.
    - Пример workflow для тестирования (`test.yml`):
@@ -147,3 +153,23 @@ jobs:
       with:
         name: release
         path: ./dist # Измените на путь к вашим собранным файлам
+```
+### Оптимизация размеров артефактов GitHub Actions:
+
+Для економии используемого пространства с дистрибутивов выбираем только установочные файлы приложений, и указываем сохранение 14 дней в настройках Actions
+
+```
+ ...
+ - name: Install zip
+      run: sudo apt-get install zip -y
+
+    - name: Create artifacts zip
+      run: |
+        find ./dist -type f \( -name "*.exe" -o -name "*.dmg" \) -exec zip ./artifacts.zip {} +
+
+    - name: Upload Artifacts
+      uses: actions/upload-artifact@v2
+      with:
+        name: release
+        path: ./artifacts.zip
+ ...
