@@ -1,5 +1,6 @@
 Repository | Review  | Release  | Last Update
 |--|--|--|--|
-|[Zora_Script](https://github.com/DegenSoft/Zora_script)  | [8fc29cb](https://github.com/DegenSoft/Zora_script/commit/8fc29cbc02e694ce0a5f4bd8956ece48af4895f8) | [8fc29cb](https://github.com/DegenSoft/Zora_script/commit/8fc29cbc02e694ce0a5f4bd8956ece48af4895f8)  | 18.12.23
-| [LayerZero Soft](https://github.com/DegenSoft/LayerZero_degensoft) |[ffbb59e](https://github.com/DegenSoft/LayerZero_degensoft/commit/ffbb59e9c987db6d66944e57e5e66b4336cf9227)  |  | 18.12.23 |
-| [Galxe_Script](https://github.com/DegenSoft/Galxe_Claimer_Script)| [fc4dcda](https://github.com/DegenSoft/Galxe_Claimer_Script/commit/fc4dcdab2608854a9cd6b2c56da1b2ee31b38b45) | [fc4dcda](https://github.com/DegenSoft/Galxe_Claimer_Script/commit/fc4dcdab2608854a9cd6b2c56da1b2ee31b38b45) | 18.12.23
+|[Zora_Script](https://github.com/DegenSoft/Zora_script)  | [8fc29cb](https://github.com/DegenSoft/Zora_script/commit/8fc29cbc02e694ce0a5f4bd8956ece48af4895f8)✅ | [8fc29cb](https://github.com/DegenSoft/Zora_script/commit/8fc29cbc02e694ce0a5f4bd8956ece48af4895f8)  | 18.12.23
+| [LayerZero Soft](https://github.com/DegenSoft/LayerZero_degensoft) |[ffbb59e](https://github.com/DegenSoft/LayerZero_degensoft/commit/ffbb59e9c987db6d66944e57e5e66b4336cf9227)✅  |  | 18.12.23 |
+| [Galxe_Script](https://github.com/DegenSoft/Galxe_Claimer_Script)| [fc4dcda](https://github.com/DegenSoft/Galxe_Claimer_Script/commit/fc4dcdab2608854a9cd6b2c56da1b2ee31b38b45)❌ | [fc4dcda](https://github.com/DegenSoft/Galxe_Claimer_Script/commit/fc4dcdab2608854a9cd6b2c56da1b2ee31b38b45) | 18.12.23
+| [Linea](https://github.com/DegenSoft/Linea_degensoft)| [5e469c6](https://github.com/DegenSoft/Linea_degensoft/commit/5e469c614a8c9cea75e471573bfbe3c780007dda)❌ | [79e28c9](https://github.com/DegenSoft/Linea_degensoft/commit/79e28c9bda418ff1328ea7a77e39c26ef110b708) | 19.12.23
